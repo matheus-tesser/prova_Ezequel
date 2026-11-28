@@ -1,4 +1,3 @@
---v3--
 
 CREATE TABLE cliente (
     id_cliente SERIAL PRIMARY KEY,
